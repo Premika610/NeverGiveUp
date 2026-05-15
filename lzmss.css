@@ -1,0 +1,51 @@
+h1{
+    color:palevioletred;
+     font-family: Hlvetica;
+    font: size 88px;
+    text-align: center;
+    background-color: rgb(20, 130, 255);
+    font-style: italic;
+    font-weight: 200;
+  }
+body{
+    background-color: blueviolet;
+}
+ul{
+  font-size: 100px;
+  font-style: initial;
+  list-style-type: square;
+}
+p{
+   border:5px solid rgb beige;
+}
+h2{
+  border-bottom: 6px solid#333; 
+}
+h1{
+  padding:25px 50px  90px;
+  background-color: blanchedalmond;
+}
+p{ 
+  margin: 25px 50px 75px 90px;
+  background-color: chartreuse;
+}
+.block { 
+  display: square;
+  height:20%;
+  border:no-boders;
+  background-color: ghostwhite;
+  color:black;
+  font-size: 30px;
+  text-align: center;
+}
+input, textarea{
+  width:500px;
+  margin-top:10px;
+  margin-bottom:30;
+  padding:20px;
+  font-size:18px;
+}
+.submit{
+  background-color: deeppink;#dee7ec;
+  color:goldenrod#889eab;
+}
